@@ -1,13 +1,51 @@
-​D-Ai: The Future of Creation in Slack
-​D-Ai is an all-in-one, high-intelligence creative suite and assistant designed to transform your Slack workspace into a powerhouse of productivity and media generation. Powered by the latest Gemini 3.1 Pro models, D-Ai provides complex reasoning and high-end creative tools directly within your chat interface.  
-​🚀 Key Capabilities
-​Intelligent Assistant: Engage in multi-turn conversations for complex tasks, creative writing, or technical problem-solving.  
-​Up-to-Date Insights: D-Ai is grounded with Google Search and Google Maps, ensuring the information you receive is accurate and current.  
-​Wallpaper & Image Engine: Generate unique, vibe-based visual content (optimized at a 9:16 aspect ratio) using simple text prompts.  
-​Creative Suite: Create high-fidelity music tracks with Lyria or cinematic video clips with Veo without leaving Slack.  
-​Voice-Ready Interaction: Features a digital voice for text-to-speech feedback and supports direct voice commands.  
-​🛠️ Enterprise-Grade Tech Stack
-​D-Ai leverages a cutting-edge stack to ensure speed and reliability:
-​Logic: Gemini 3.1 Pro for advanced reasoning.  
-​Media: Lyria-3 for music and Veo-3.1 for video generation.  
-​Security: Integrated with Firebase for secure data persistence and cloud syncing across your devices.
+# 🤖 D-Ai: The Future of Creation
+
+![D-Ai Banner](https://drive.google.com/file/d/11kldtkrzZXpBFiiy6bLFGDqN5yBasaG0/view?usp=drivesdk)
+![Tech](https://img.shields.io/badge/Stack-React%2019%20%2B%20Firebase-orange?style=for-the-badge)
+![Design](https://img.shields.io/badge/Design-Glassmorphism-cyan?style=for-the-badge)
+
+**D-Ai** is a powerful, mobile-first AI-driven web application designed for high-intelligence assistance and creative media generation. From generating cinematic videos to composing high-fidelity music, D-Ai brings the power of Google's latest models into a single, sleek interface.
+
+---
+
+## 🚀 Key Features
+
+### 🖼️ Wallpaper & Visual Engine
+*   **Vibe-Based Generation:** Create unique 9:16 mobile wallpapers by describing a "vibe" (e.g., *Cyberpunk Neon Rain*).
+*   **Remix System:** Use existing images as style references for new variations.
+*   **Full-Screen Preview:** Optimized for mobile displays with high-resolution detail.
+
+### 🤖 Intelligent Assistant
+*   **Deep Reasoning:** Powered by `gemini-3.1-pro` for multi-turn, complex conversations.
+*   **Real-World Grounding:** Integrated with **Google Search** and **Google Maps** for real-time accuracy.
+*   **Persistent Memory:** Chat history is securely synced via Firebase Firestore.
+
+### 🎵 Creative Suite
+*   **Music (Lyria):** Generate 30s clips or full tracks with high-fidelity audio.
+*   **Video (Veo):** Transform text prompts into cinematic video clips.
+*   **Speech (TTS):** D-Ai communicates via a clear digital voice using `gemini-2.5-flash-tts`.
+
+### 🎙️ Voice Interaction
+*   **Wake Word "007":** Hands-free activation for voice-led assistance.
+*   **Digital Aesthetic:** Features a dark-themed UI using **Space Grotesk** and **JetBrains Mono** fonts for a modern developer vibe.
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Frontend** | React 19, Vite, Tailwind CSS 4, Framer Motion |
+| **Backend** | Firebase (Auth, Firestore) |
+| **LLM (Chat)** | `gemini-3.1-pro-preview` |
+| **Image Gen** | `gemini-3.1-flash-image-preview` |
+| **Audio/Video** | `lyria-3-pro` & `veo-3.1-fast` |
+
+---
+
+## ⚙️ Installation & Setup
+
+1. **Clone the Repository**
+   ```bash
+   git clone [https://github.com/your-username/D-Ai.git](https://github.com/your-username/D-Ai.git)
+   cd D-Ai
